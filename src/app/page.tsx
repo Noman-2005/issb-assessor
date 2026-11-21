@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
+import ObservanceHero from "@/components/ObservanceHero";
 
 const logos = [
   { src: "/logos/swords.jpg", c: "#e11d2e", alt: "Swords" },
@@ -78,6 +79,7 @@ export default function Landing() {
         </p>
 
         <div className="my-7 h-[3px] w-40 rounded bg-gradient-to-r from-[#e11d2e] via-[#0b1f5c] to-[#4da6ff]" />
+                <ObservanceHero />
 
         <div className="my-10 flex items-center justify-center gap-4 sm:my-12 sm:gap-10">
           {logos.map((l) => (

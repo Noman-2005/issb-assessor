@@ -41,3 +41,30 @@ body {
   from { opacity: 0; transform: translateY(18px) scale(0.96); filter: blur(6px); }
   to { opacity: 1; transform: none; filter: blur(0); }
 }
+
+@keyframes obs-sheen {
+  from { background-position: 200% 0; }
+  to { background-position: -200% 0; }
+}
+
+@keyframes obs-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes obs-pop {
+  from { opacity: 0; transform: translateY(16px) scale(0.97); }
+  to { opacity: 1; transform: none; }
+}
+
+.obs-sheen { animation: obs-sheen 7s linear infinite; }
+.obs-fade { animation: obs-fade 0.35s ease both; }
+.obs-pop { animation: obs-pop 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+
+@media (prefers-reduced-motion: reduce) {
+  .obs-sheen,
+  .obs-fade,
+  .obs-pop {
+    animation: none;
+  }
+}
