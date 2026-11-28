@@ -10,12 +10,14 @@ const playfair = Playfair_Display({ subsets: ["latin"], weight: ["600", "800"], 
 export const metadata: Metadata = {
   title: "ISSB Assessor",
   description: "Preparation for the ISSB with Precision",
+  appleWebApp: { capable: true, title: "ISSB Assessor", statusBarStyle: "default" },
 };
 
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover",
+  themeColor: "#ffffff",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
